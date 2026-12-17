@@ -150,7 +150,7 @@ An Android application designed to collect and manage operational data.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=nikhilpatil20&theme=tokyonight&no-frame=true&margin-w=8&row=1&column=6" alt="GitHub Trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=nikhilpatil20&theme=tokyonight&no-frame=true&margin-w=8&row=1&column=6" alt="GitHub Profile Trophies"/>
 
 </div>
 
