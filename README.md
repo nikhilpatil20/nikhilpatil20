@@ -1,165 +1,187 @@
-<!-- PROFILE HEADER -->
+&#x20;\<!-- ================================================== -->
 
-<div align="center">
+\<!--              NIKHIL PATIL PROFILE                -->
 
-# 👋 Hey, I'm Nikhil Patil
+\<!-- ================================================== -->
 
-### 🚀 Android Developer | Java | Kotlin | Mobile Application Development
+\<div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Android+Developer+%7C+4%2B+Years+Experience;Building+Smart+Mobile+Applications;Java+%7C+Kotlin+%7C+Android+SDK;Turning+Ideas+Into+Applications" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:0077B6,100:00D9FF&height=230&section=header&text=NIKHIL%20PATIL&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=ANDROID%20APPLICATION%20DEVELOPER&descAlignY=60&descSize=20](https://capsule-render.vercel.app/api?type=waving\&color=0:090979,50:0077B6,100:00D9FF\&height=230\&section=header\&text=NIKHIL%20PATIL\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&animation=fadeIn\&desc=ANDROID%20APPLICATION%20DEVELOPER\&descAlignY=60\&descSize=20)"/>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=nikhilpatil20&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Android+Developer+%7C+4%2B+Years+Experience;Java+%7C+Kotlin+%7C+Android+SDK;Building+Smart+Mobile+Applications;Turning+Ideas+Into+Reality](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Android+Developer+%7C+4%2B+Years+Experience;Java+%7C+Kotlin+%7C+Android+SDK;Building+Smart+Mobile+Applications;Turning+Ideas+Into+Reality)" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nikhil-patil-404669239/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/nikhilpatil20)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:patilnik008@gmail.com)
+\<br/>
 
-</div>
+\<img src="[https://komarev.com/ghpvc/?username=nikhilpatil20&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge](https://komarev.com/ghpvc/?username=nikhilpatil20\&label=PROFILE+VIEWS\&color=00D9FF\&style=for-the-badge)" />
+
+\<br/>\<br/>
+
+\<a href="[https://www.linkedin.com/in/nikhil-patil-404669239/](https://www.linkedin.com/in/nikhil-patil-404669239/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://github.com/nikhilpatil20](https://github.com/nikhilpatil20)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="mailto\:patilnik008\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\</div>
 
 ---
 
 ## 💫 About Me
 
-I'm a passionate **Android Application Developer with 4+ years of experience**, specializing in building mobile applications using Java and Kotlin.
+\<img align="right" width="240" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" />
 
-I enjoy transforming ideas into functional, user-friendly applications with clean code, good architecture, and smooth performance.
+I'm **Nikhil Patil**, an Android Application Developer with **4+ years of experience** in building mobile applications using Java and Kotlin.
 
-- 📱 Experienced in Android application development.
-- 🏗️ Knowledge of MVVM, MVP and MVC architectures.
-- 🔗 Hands-on experience with REST API integration.
-- 💾 Experience with SQLite, Room Database and Firebase.
-- 🎥 Worked on RTSP Live Camera Streaming applications.
-- 🗺️ Experience with Google Maps and Location Services.
-- 🧠 Interested in exploring AI-powered mobile applications.
+I enjoy transforming ideas into functional, user-friendly applications with clean code, scalable architecture, and smooth performance.
+
+- 🚀 Android Developer with 4+ years of experience.
+- 📱 Java, Kotlin, Android SDK and XML.
+- 🏗️ MVVM, MVP and MVC architectures.
+- 🔗 REST API integration and Retrofit.
+- 💾 SQLite, Room Database and Firebase.
+- 🎥 RTSP Live Camera Streaming.
+- 🗺️ Google Maps and Location Services.
+- 🧠 Exploring AI-powered mobile applications.
 - 📍 Pune, Maharashtra, India.
-- 🤝 Open to exciting Android development opportunities.
+- 🤝 Open to Android Development opportunities.
+
+\<br clear="right"/>
 
 ---
 
-## ⚡ Tech Stack & Tools
+## ⚡ Technical Skills
 
-<div align="center">
+\<div align="center">
 
-### Android Development
+### 📱 Android Development
 
-<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java,gradle,firebase" />
+\<img src="[https://skillicons.dev/icons?i=androidstudio,kotlin,java,gradle,firebase&theme=dark](https://skillicons.dev/icons?i=androidstudio,kotlin,java,gradle,firebase\&theme=dark)" />
 
-### Programming Languages
+### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,kotlin,c,cpp" />
+\<img src="[https://skillicons.dev/icons?i=java,kotlin,c,cpp&theme=dark](https://skillicons.dev/icons?i=java,kotlin,c,cpp\&theme=dark)" />
 
-### Database & Backend
+### 🗄️ Database & Backend
 
-<img src="https://skillicons.dev/icons?i=firebase,mongodb,sqlite" />
+\<img src="[https://skillicons.dev/icons?i=firebase,mongodb,sqlite&theme=dark](https://skillicons.dev/icons?i=firebase,mongodb,sqlite\&theme=dark)" />
 
-### Tools & Design
+### 🛠️ Tools & Technologies
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,figma,photoshop" />
+\<img src="[https://skillicons.dev/icons?i=git,github,postman,figma,photoshop&theme=dark](https://skillicons.dev/icons?i=git,github,postman,figma,photoshop\&theme=dark)" />
 
-</div>
+\</div>
 
 ---
 
-## 📱 Featured Projects
+## 🚀 Featured Projects
 
-### 01. EmployeeAttendanceApp
+### 📍 01. EmployeeAttendanceApp
 
 **Android Employee Attendance Management Application**
 
 A mobile application designed to simplify employee attendance and leave management.
 
 **Key Features**
-- 📍 GPS-based attendance tracking
-- 👤 Employee registration and login
-- ⏱️ Working hours tracking
-- 📅 Attendance history
-- 📝 Leave management
-- 📊 Employee attendance records
 
-**Tech:** Android | Java/Kotlin | XML | SQLite/Room | Location Services
+- 📍 GPS-based attendance tracking.
+- 👤 Employee registration and login.
+- ⏱️ Working hours tracking.
+- 📅 Attendance history.
+- 📝 Leave management.
+- 📊 Employee attendance records.
 
-### 02. RTSP Live Camera Streaming App
+**Tech Stack:** Android | Java/Kotlin | XML | SQLite/Room | Location Services
+
+---
+
+### 🎥 02. RTSP Live Camera Streaming App
 
 **Live Camera Monitoring Application**
 
 An Android application for monitoring live camera streams through RTSP URLs.
 
 **Key Features**
-- 🎥 Live RTSP camera streaming
-- 📺 Video playback
-- 🔗 Unique camera URL integration
-- 📱 Camera management
 
-**Tech:** Android | Java/Kotlin | ExoPlayer | RTSP
+- 🎬 Live RTSP camera streaming.
+- 📺 Video playback.
+- 🔗 Unique camera URL integration.
+- 📱 Camera management.
 
-### 03. Data Collection Application
+**Tech Stack:** Android | Java/Kotlin | ExoPlayer | RTSP
+
+---
+
+### 📋 03. Data Collection Application
 
 **Digital Data Collection & Management**
 
 An Android application designed to collect and manage operational data.
 
 **Key Features**
-- 📋 Digital data collection forms
-- 💾 SQLite database integration
-- 🔗 REST API integration
-- 📊 Data management
 
-**Tech:** Android | Java | XML | SQLite | REST API
+- 📋 Digital data collection forms.
+- 💾 SQLite database integration.
+- 🔗 REST API integration.
+- 📊 Data management.
+
+**Tech Stack:** Android | Java | XML | SQLite | REST API
 
 ---
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+\<div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nikhilpatil20&show_icons=true&theme=tokyonight&hide_border=true" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=nikhilpatil20&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=nikhilpatil20\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilpatil20&layout=compact&theme=tokyonight&hide_border=true" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilpatil20&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilpatil20\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=nikhilpatil20&theme=tokyonight&hide_border=true" />
+\<br/>\<br/>
 
-</div>
+\<img width="90%" src="[https://streak-stats.demolab.com?user=nikhilpatil20&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=nikhilpatil20\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
 
 ---
 
 ## 🏆 GitHub Achievements
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=nikhilpatil20&theme=tokyonight&no-frame=true&row=1&column=6" />
+\<img src="[https://github-profile-trophy.vercel.app/?username=nikhilpatil20&theme=tokyonight&no-frame=true&margin-w=8&row=1&column=6](https://github-profile-trophy.vercel.app/?username=nikhilpatil20\&theme=tokyonight\&no-frame=true\&margin-w=8\&row=1\&column=6)" />
 
-</div>
+\</div>
 
 ---
 
 ## 🐍 Contribution Activity
 
-<div align="center">
+\<div align="center">
 
-<img src="https://raw.githubusercontent.com/nikhilpatil20/nikhilpatil20/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+\<img width="100%" src="[https://raw.githubusercontent.com/nikhilpatil20/nikhilpatil20/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/nikhilpatil20/nikhilpatil20/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake Animation"/>
 
-</div>
+\</div>
 
 ---
 
 ## 🌐 Let's Connect
 
-<div align="center">
+\<div align="center">
 
-💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/nikhil-patil-404669239/)
+\<a href="[https://www.linkedin.com/in/nikhil-patil-404669239/](https://www.linkedin.com/in/nikhil-patil-404669239/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Nikhil%20Patil-0077B5?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Nikhil%20Patil-0077B5?style=for-the-badge\&logo=linkedin)"/>
+\</a>
 
-📧 **Email:** [patilnik008@gmail.com](mailto:patilnik008@gmail.com)
+\<a href="mailto\:patilnik008\@gmail.com">
+\<img src="[https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail)"/>
+\</a>
 
-🐙 **GitHub:** [nikhilpatil20](https://github.com/nikhilpatil20)
+\<a href="[https://github.com/nikhilpatil20](https://github.com/nikhilpatil20)">
+\<img src="[https://img.shields.io/badge/GitHub-nikhilpatil20-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-nikhilpatil20-181717?style=for-the-badge\&logo=github)"/>
+\</a>
 
-📍 **Location:** Pune, Maharashtra, India
+\<br/>\<br/>
 
----
+### 💡 "Turning Ideas Into Apps, One Line of Code at a Time."
 
-### 💡 "Building applications, solving problems, and learning something new every day."
+**Thanks for visiting my profile!** ⭐
 
-⭐ Thanks for visiting my profile!
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:0077B6,100:090979&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,50:0077B6,100:090979\&height=120\&section=footer)"/>
 
-</div>
+\</div>
